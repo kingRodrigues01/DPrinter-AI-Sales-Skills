@@ -243,37 +243,37 @@ Compatível com:
 
 ## Fase 1
 
-- Pesquisa Comercial
+- [ ] TODO: Criar skill de Pesquisa Comercial
 
-- Qualificação
+- [ ] TODO: Criar skill de Qualificação
 
-- ROI
+- [ ] TODO: Criar skill de ROI
 
-- Payback
+- [ ] TODO: Criar skill de Payback
 
 ## Fase 2
 
-- CRM Inteligente
+- [ ] TODO: Criar skill de CRM Inteligente
 
-- Feiras
+- [ ] TODO: Criar skill de Feiras
 
-- Pós-venda
+- [ ] TODO: Criar skill de Pós-venda
 
-- Marketing
+- [ ] TODO: Criar skill de Marketing
 
 ## Fase 3
 
-- Integração com APIs
+- [ ] TODO: Integrar com APIs externas
 
-- Google Maps
+- [ ] TODO: Integrar com Google Maps
 
-- CRM
+- [ ] TODO: Integrar com CRM
 
-- ERP
+- [ ] TODO: Integrar com ERP
 
-- WhatsApp
+- [ ] TODO: Integrar com WhatsApp
 
-- E-mail
+- [ ] TODO: Integrar com E-mail
 
 ---
 
